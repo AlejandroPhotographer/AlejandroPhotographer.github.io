@@ -128,7 +128,19 @@ h2 { font-size: 1.4rem; font-weight: 400; letter-spacing: .04em; margin-bottom: 
   .item { transition: none; opacity: 1; transform: none; }
 }
 
-/* ============ Footer ============ */
-.site-footer {display: flex; justify-content: space-between; align-items: centrer;}
+/* ============ Footer (PROBANDO) ============ */
+
+/*.site-footer {display: flex; justify-content: space-between; align-items: centrer;}
 .social { display: var(--muted); display: flex; transition: color .2s, opacity .2s;}
 .social:hover {color:var(--text); opacity: 1; }
+(BORRAR LUEGO)*/
+
+
+.socials { display: flex; gap: 16px; margin-top: 8px; }
+.socials a {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--text); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  transition: transform .2s, background .2s;
+}
+.socials a:hover { opacity: 1; background: #444; transform: translateY(-2px); }
