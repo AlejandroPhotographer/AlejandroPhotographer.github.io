@@ -108,7 +108,7 @@ h2 { font-size: 1.4rem; font-weight: 400; letter-spacing: .04em; margin-bottom: 
 .lb-prev { left: 8px; top: 50%; transform: translateY(-50%); }
 .lb-next { right: 8px; top: 50%; transform: translateY(-50%); }
 
-/* ============ Responsive ============ */
+/* ============ Responsive ============*/
 @media (max-width: 760px) {
   .gallery { column-count: 1; }
   .about-grid { grid-template-columns: 1fr; gap: 24px; }
@@ -127,3 +127,8 @@ h2 { font-size: 1.4rem; font-weight: 400; letter-spacing: .04em; margin-bottom: 
   html { scroll-behavior: auto; }
   .item { transition: none; opacity: 1; transform: none; }
 }
+
+/* ============ Footer ============ */
+.site-footer {display: flex; justify-content: space-between; align-items: centrer;}
+.social { display: var(--muted); display: flex; transition: color .2s, opacity .2s;}
+.social:hover {color:var(--text); opacity: 1; }
