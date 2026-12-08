@@ -13,7 +13,7 @@ const photos = [
    { src: "img/paisaje-02.jpg", title: "Estuario", category: "paisaje", ratio: "3/2" },
   { src: "img/TNT08845.JPG", title: "Taiwan", category: "arquitectura", ratio: "3/2" },
   /*{ src: "img/foto-02.jpg", title: "Título de la foto 2", category: "retrato", ratio: "2/3" },*/
-  { src: "img/urbano-05.jpg", title: "", category: "urbano",  ratio: "3/2" },
+  { src: "img/urbano-05.jpg", title: "Bajo las banderas", category: "urbano",  ratio: "3/2" },
   { src: "img/urbano-02.jpg", title: "Lane 296", category: "urbano",  ratio: "3/2" },
   /*{ src: "img/foto-04.jpg", title: "Título de la foto 4", category: "retrato", ratio: "4/5" },*/
   { src: "img/arquitectura-04.jpg", title: "Simetría", category: "arquitectura", ratio: "16/9" },
