@@ -102,7 +102,7 @@ function openLightbox(index) {
   const p = photos[index];
   lbImg.src = p.src;
   lbImg.alt = p.title;
-  lbCap.textContent = p.title;
+  lbCap.textContent = lang === "en" ? (TITLES_EN[p.title] || p.title) : p.title;
   lb.classList.add("open");
   lb.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
@@ -186,3 +186,22 @@ function setLang(l) {
 }
 document.querySelectorAll(".lang").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
 try { setLang(localStorage.getItem("lang") || (navigator.language.startsWith("es") ? "es" : "en")); } catch (e) {}
+
+
+/*============ TRADUCCION DE TITULO DE CADA FOTO ============*/ 
+
+const TITLES_EN = {
+  "Linternas": "Lanterns",
+  "Sala dorada": "Golden Hall",
+  "Ritmo": "Rhythm",
+  "Simetría": "Symmetry",
+  "Rojo sobre negro": "Red on Black",
+  "Lane 296": "Lane 296",
+  "Reflejos": "Reflections",
+  "Camino de banderas": "Path of Flags",
+  "Bajo las banderas": "Under the Flags",
+  "Castle Hill": "Castle Hill",
+  "Marea baja": "Low Tide",
+  "Port Hills": "Port Hills",
+  "Germinar": "Sprouting"
+};
