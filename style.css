@@ -148,6 +148,15 @@ h2 { font-size: 1.4rem; font-weight: 400; letter-spacing: .04em; margin-bottom: 
 
 /* ============ Parte de traduccion de pag ===========*/
 
-.langs { font-size: .8rem; color: var(--muted); }
-.lang { background: none; border: 0; cursor: pointer; font: inherit; color: var(--muted); }
-.lang.is-active { color: var(--text); border-bottom: 1px solid var(--text); }
+.langs { display: inline-flex; align-items: center; gap: 8px; font-size: .8rem; letter-spacing: .06em; color: var(--muted); }
+.lang {
+  background: none; border: 0; border-bottom: 1px solid transparent;
+  padding: 0 0 3px; cursor: pointer; font: inherit; color: var(--muted);
+  transition: color .2s, border-color .2s;
+}
+.lang:hover, .lang.is-active { color: var(--text); border-color: var(--text); }
+
+@media (max-width: 760px) {
+  .langs { padding: 16px clamp(20px, 4vw, 48px); border-top: 1px solid var(--line); }
+  .nav.open { max-height: 320px; }
+}
