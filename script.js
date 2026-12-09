@@ -179,7 +179,7 @@ function setLang(l) {
   lang = l;
   document.documentElement.lang = l;
   document.querySelectorAll("[data-i18n]").forEach((el) => {
-    el.innerHTML = l === "en" ? EN[el.dataset.i18n] : el.dataset.es;
+    el.innerHTML = l === "en" && EN[el.dataset.i18n] ? EN[el.dataset.i18n] : el.dataset.es;
   });
   document.querySelectorAll(".lang").forEach((b) => b.classList.toggle("is-active", b.dataset.lang === l));
   try { localStorage.setItem("lang", l); } catch (e) {}
