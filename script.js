@@ -8,16 +8,16 @@
                mientras no ponga la imagen real (ej. "3/2", "2/3")
    ========================================================== */
 const photos = [
+ { src: "img/arquitectura-04.jpg", title: "Simetría", category: "arquitectura", ratio: "16/9" },
   { src: "img/paisaje-01.jpg", title: "Castle hill", category: "paisaje", ratio: "3/2" },
-  { src: "img/paisaje-03.jpg", title: "Valle al atardecer", category: "paisaje", ratio: "3/2" },
-   { src: "img/paisaje-02.jpg", title: "Estuario", category: "paisaje", ratio: "3/2" },
-  { src: "img/TNT08845.JPG", title: "Taiwan", category: "arquitectura", ratio: "3/2" },
   /*{ src: "img/foto-02.jpg", title: "Título de la foto 2", category: "retrato", ratio: "2/3" },*/
-  { src: "img/urbano-05.jpg", title: "Bajo las banderas", category: "urbano",  ratio: "3/2" },
+   { src: "img/urbano-05.jpg", title: "Bajo las banderas", category: "urbano",  ratio: "3/2" },
   { src: "img/urbano-02.jpg", title: "Lane 296", category: "urbano",  ratio: "3/2" },
   /*{ src: "img/foto-04.jpg", title: "Título de la foto 4", category: "retrato", ratio: "4/5" },*/
-  { src: "img/arquitectura-04.jpg", title: "Simetría", category: "arquitectura", ratio: "16/9" },
+  { src: "img/paisaje-03.jpg", title: "Valle al atardecer", category: "paisaje", ratio: "3/2" },
+  
   { src: "img/urbano-03.jpg", title: "Reflejos", category: "urbano",  ratio: "2/3" },
+  { src: "img/paisaje-02.jpg", title: "Estuario", category: "paisaje", ratio: "3/2" },
   
   /*{ src: "img/foto-08.jpg", title: "Título de la foto 8", category: "retrato", ratio: "3/2" },*/
   { src: "img/brote_mejorada.jpg", title: "Brote ", category: "detalles", ratio: "3/2" },
