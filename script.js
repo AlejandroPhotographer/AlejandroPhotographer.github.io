@@ -157,3 +157,32 @@ nav.querySelectorAll("a").forEach((a) =>
 );
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+
+
+/*  ============ TRADUCCION AL INGLES ============ */
+
+
+const EN = {
+  nav_portfolio:"Portfolio", nav_about:"About", nav_contact:"Contact",
+  f_all:"All", f_arch:"Architecture", f_urban:"Urban", f_details:"Details", f_land:"Landscape",
+  about_h:"About me",
+  about_1:"I'm Guillermo, a photographer and audiovisual communication technician. My interest in photography comes from a curiosity for observing my surroundings, exploring light and capturing the details that often go unnoticed.",
+  about_2:"I'm especially drawn to architecture, urban spaces and the relationship between structures, their surroundings and the people who inhabit them. I find inspiration in the shapes, lines, textures and compositions found in everyday life.",
+  about_3:"My audiovisual background has helped me develop a way of seeing that combines visual sensitivity with attention to the technical side of the image. Through photography I experiment with different perspectives, convey feelings and find beauty in seemingly ordinary places and situations.",
+  about_4:"This portfolio brings together a selection of my work and visual explorations, reflecting my evolution, my interests and the way I interpret the world through the camera.",
+  contact_h:"Contact", contact_p:"Have a project in mind? Write to me."
+};
+let lang = "es";
+document.querySelectorAll("[data-i18n]").forEach((el) => (el.dataset.es = el.innerHTML));
+function setLang(l) {
+  lang = l;
+  document.documentElement.lang = l;
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    el.innerHTML = l === "en" ? EN[el.dataset.i18n] : el.dataset.es;
+  });
+  document.querySelectorAll(".lang").forEach((b) => b.classList.toggle("is-active", b.dataset.lang === l));
+  try { localStorage.setItem("lang", l); } catch (e) {}
+}
+document.querySelectorAll(".lang").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
+try { setLang(localStorage.getItem("lang") || (navigator.language.startsWith("es") ? "es" : "en")); } catch (e) {}
